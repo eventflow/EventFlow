@@ -260,7 +260,7 @@ To configure Redis as a read model store, call `UseRedisReadModel<>` or
 `UseRedisReadModel<,>` with your read model and optionally the _ReadModelLocator_ as the generic
 argument.
 
-In order to use Redis as your read model store, you need to enable the Redis Search and Redis JSON modules, both of which are included in [Redis Stack](https://redis.io/docs/stack/get-started/install/docker/).
+In order to use Redis as your read model store, you need to enable the Redis Search and Redis JSON modules, both of which are included in [Redis Stack](https://redis.io/docs/latest/operate/oss_and_stack/install/install-stack/docker/).
 
 ```csharp
 // ...
