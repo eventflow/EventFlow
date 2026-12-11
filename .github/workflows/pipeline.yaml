@@ -77,6 +77,27 @@ jobs:
         sudo sysctl -w fs.file-max=262144
         sudo sysctl -w vm.max_map_count=262144
 
+    - name: Run EventStore
+      run: |
+        docker run --detach \
+          --name eventstore \
+          --publish 1113:1113 \
+          --publish 2113:2113 \
+          eventstore/eventstore:24.10 \
+          --insecure \
+          --run-projections=All \
+          --enable-atom-pub-over-http
+
+        for attempt in {1..30}; do
+          if curl --silent --fail --output /dev/null http://localhost:2113/health/live; then
+            exit 0
+          fi
+          sleep 2
+        done
+
+        docker logs eventstore
+        exit 1
+
     - name: Run Elasticsearch
       uses: elastic/elastic-github-actions/elasticsearch@master
       with:
