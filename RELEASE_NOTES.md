@@ -1,4 +1,4 @@
-### New in 1.2.4 (not released yet)
+### New in 1.3.0 (not released yet)
 
 * Fix/breaking: Upgraded DbUp dependencies and updated `DbUpUpgradeLog` to implement the
   `dbup-core` 6.x `IUpgradeLog` interface
