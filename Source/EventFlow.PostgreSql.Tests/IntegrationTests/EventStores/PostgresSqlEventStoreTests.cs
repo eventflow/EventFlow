@@ -25,7 +25,7 @@ using System.Threading;
 using EventFlow.PostgreSql.Connections;
 using EventFlow.PostgreSql.EventStores;
 using EventFlow.PostgreSql.Extensions;
-using EventFlow.PostgreSql.TestsHelpers;
+using EventFlow.TestHelpers.PostgreSql;
 using EventFlow.TestHelpers;
 using EventFlow.TestHelpers.Suites;
 using Microsoft.Extensions.DependencyInjection;

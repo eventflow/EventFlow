@@ -1,5 +1,13 @@
 ### New in 1.2.4 (not released yet)
 
+* Fix/breaking: Upgraded DbUp dependencies and updated `DbUpUpgradeLog` to implement the
+  `dbup-core` 6.x `IUpgradeLog` interface
+  - `EventFlow.Sql`: `dbup-core` `5.0.37` → `6.1.1`
+  - `EventFlow.MsSql`: `dbup-sqlserver` `7.2.0` and `Microsoft.Data.SqlClient` `6.1.4` on `net8.0`/`net10.0` (`6.0.16` / `5.2.2` on older TFMs)
+  - `EventFlow.PostgreSql`: `dbup-postgresql` `4.1.0` → `7.0.1`, `Npgsql` `4.1.14` → `8.0.7`
+  - `EventFlow.SQLite`: removed unused `dbup-sqlserver` reference
+  - `EventFlow.TestHelpers`: moved `PostgreSqlHelpz` from `EventFlow.PostgreSql.Tests` (matching `MsSqlHelpz`)
+
 ### New in 1.2.3 (released 2025-12-06)
 
 - New: Compiled and packaged for .NET 10, which has the dependency on `System.Linq.Async` removed

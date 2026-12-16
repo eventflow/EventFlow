@@ -24,7 +24,7 @@ using System;
 using EventFlow.EntityFramework.Extensions;
 using EventFlow.EntityFramework.Tests.Model;
 using EventFlow.Extensions;
-using EventFlow.PostgreSql.TestsHelpers;
+using EventFlow.TestHelpers.PostgreSql;
 using EventFlow.TestHelpers;
 using EventFlow.TestHelpers.Suites;
 using Microsoft.Extensions.DependencyInjection;
