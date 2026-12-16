@@ -14,6 +14,6 @@ jobs:
     with:
       bake-convention: 'Release'
       environment: 'release'
-      version: "1.2.3"
+      version: "1.3.0"
     secrets:
       nuget-api-key: ${{ secrets.NUGET_APIKEY }}
