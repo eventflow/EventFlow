@@ -23,7 +23,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace EventFlow.PostgreSql.TestsHelpers
+namespace EventFlow.TestHelpers.PostgreSql
 
 {
     public static class PostgreSqlHelpz

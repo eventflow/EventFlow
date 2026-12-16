@@ -20,6 +20,7 @@
 // IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 // CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
+using System;
 using DbUp.Engine.Output;
 using Microsoft.Extensions.Logging;
 
@@ -35,19 +36,34 @@ namespace EventFlow.Sql.Integrations
             _logger = logger;
         }
 
-        public void WriteInformation(string format, params object[] args)
+        public void LogTrace(string format, params object[] args)
+        {
+            _logger.LogTrace(format, args);
+        }
+
+        public void LogDebug(string format, params object[] args)
+        {
+            _logger.LogDebug(format, args);
+        }
+
+        public void LogInformation(string format, params object[] args)
         {
             _logger.LogInformation(format, args);
         }
 
-        public void WriteWarning(string format, params object[] args)
+        public void LogWarning(string format, params object[] args)
         {
             _logger.LogWarning(format, args);
         }
 
-        public void WriteError(string format, params object[] args)
+        public void LogError(string format, params object[] args)
         {
             _logger.LogError(format, args);
+        }
+
+        public void LogError(Exception ex, string format, params object[] args)
+        {
+            _logger.LogError(ex, format, args);
         }
     }
 }

@@ -23,7 +23,7 @@
 using Npgsql;
 using System;
 
-namespace EventFlow.PostgreSql.TestsHelpers
+namespace EventFlow.TestHelpers.PostgreSql
 {
     public class PostgressSqlDatabase : IPostgreSqlDatabase
     {

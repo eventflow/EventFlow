@@ -22,7 +22,7 @@
 
 using System;
 using EventFlow.EntityFramework.Tests.Model;
-using EventFlow.PostgreSql.TestsHelpers;
+using EventFlow.TestHelpers.PostgreSql;
 using Microsoft.EntityFrameworkCore;
 
 namespace EventFlow.EntityFramework.Tests.PostgreSql

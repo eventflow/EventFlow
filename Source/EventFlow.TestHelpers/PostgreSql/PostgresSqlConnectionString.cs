@@ -25,7 +25,7 @@ using System.Text.RegularExpressions;
 using EventFlow.ValueObjects;
 using Npgsql;
 
-namespace EventFlow.PostgreSql.TestsHelpers
+namespace EventFlow.TestHelpers.PostgreSql
 
 {
     public class PostgreSqlConnectionString : SingleValueObject<string>
